@@ -1,3 +1,5 @@
+
+
 # About
 
 This is a simple bash script that encapsulates `mysqlbinlog` utility to backup and compress binlog files. See the [blog post](https://blog.ardabeyazoglu.com/mysql-live-binlog-backup-and-restore-cjxj1kbhf001ijhs188drhofi) .
@@ -7,6 +9,11 @@ This is a simple bash script that encapsulates `mysqlbinlog` utility to backup a
 - Live backup of binlogs (handled by `mysqlbinlog` already)
 - Compression of backup files
 - Rotation of backup files
+
+# Prerequisites
+
+- `mysql` and `mysqlbinlog` client utilities
+- `pigz` (required when using the `--compress` flag)
 
 # Usage
 
